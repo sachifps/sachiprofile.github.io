@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio - Projects</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">John Ashley Ramos</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="certificates.html">Certificates</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <section id="projects" class="page-section">
+        <div class="container">
+            <h2>My Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <img src="images/project1.jpg" alt="Project 1">
+                    <h3>Utilities App</h3>
+                    <p>3 Functionalities in 1 Application.</p>
+                    <button class="btn secondary small view-project-btn" data-project="1">View Project</button>
+                </div>
+                <div class="project-card">
+                    <img src="images/project2.jpg" alt="Project 2">
+                    <h3>To-do List</h3>
+                    <p>A sleek to-do list website.</p>
+                    <button class="btn secondary small view-project-btn" data-project="2">View Project</button>
+                </div>
+                <div class="project-card">
+                    <img src="images/project3.jpg" alt="Project 3">
+                    <h3>Student Registration</h3>
+                    <p>A mock up student registration website.</p>
+                    <button class="btn secondary small view-project-btn" data-project="3">View Project</button>
+                </div>
+            </div><br>
+            <a href="index.html" class="btn secondary">Back to Home</a>
+        </div>
+    </section>
+
+    <!-- Modal Popup -->
+    <div id="project-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h3 id="modal-title">Project Title</h3>
+            <div class="modal-gallery">
+                <button class="nav-btn prev-btn">&larr;</button>
+                <img id="modal-image" src="" alt="Project Screenshot">
+                <button class="nav-btn next-btn">&rarr;</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Ashley. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
